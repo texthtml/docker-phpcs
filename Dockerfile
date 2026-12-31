@@ -15,7 +15,7 @@ RUN curl -fsSL -o phive.phar https://github.com/phar-io/phive/releases/download/
     chmod +x phive.phar
 
 # renovate: datasource=packagist depName=squizlabs/php_codesniffer
-ARG PHPCS_VERSION=4.0.4
+ARG PHPCS_VERSION=4.0.5
 
 RUN ./phive.phar install --trust-gpg-keys 5CB4F778BF9BC4FB67AE511D96E91A992CF22FF4 phpcs@$PHPCS_VERSION
 RUN ./phive.phar install --trust-gpg-keys 5CB4F778BF9BC4FB67AE511D96E91A992CF22FF4 phpcbf@$PHPCS_VERSION
